@@ -140,12 +140,17 @@ class AppDelegate: NSObject, NSApplicationDelegate {
 
   @MainActor
   private func migrateUserDefaults() {
+    ensureMigration(key: "2026-12-15-clipmac-hide-footer") {
+      // ClipMac uses the top icon bar instead of the footer.
+      Defaults[.showFooter] = false
+    }
+
     ensureMigration(key: "2024-07-01-version-2") {
       // Start 2.x from scratch.
       Defaults.reset(.migrations)
 
       // Inverse hide* configuration keys.
-      Defaults[.showFooter] = !UserDefaults.standard.bool(forKey: "hideFooter")
+      Defaults[.showFooter] = false
       Defaults[.showSearch] = !UserDefaults.standard.bool(forKey: "hideSearch")
       Defaults[.showTitle] = !UserDefaults.standard.bool(forKey: "hideTitle")
       UserDefaults.standard.removeObject(forKey: "hideFooter")
