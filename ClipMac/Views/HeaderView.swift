@@ -62,13 +62,13 @@ struct HeaderIconsView: View {
         HStack(spacing: 4) {
           Image(systemName: confirmClear ? "trash.fill" : "trash")
           if confirmClear {
-            Text("Tasdiqlash")
+            Text("Confirm")
               .font(.caption)
           }
         }
         .foregroundStyle(confirmClear ? Color.red : Color.secondary)
       }
-      .help(confirmClear ? "Yana bir marta bosing: hammasi o'chadi" : "Hammasini tozalash")
+      .help(confirmClear ? "Click again to clear history (pinned items stay)" : "Clear all")
 
       ToolbarButton {
         appState.openPreferences()
@@ -76,7 +76,7 @@ struct HeaderIconsView: View {
         Image(systemName: "gearshape")
           .foregroundStyle(Color.secondary)
       }
-      .help("Sozlamalar")
+      .help("Settings")
 
       ToolbarButton {
         appState.quit()
@@ -84,7 +84,7 @@ struct HeaderIconsView: View {
         Image(systemName: "power")
           .foregroundStyle(Color.secondary)
       }
-      .help("ClipMac'dan chiqish")
+      .help("Quit ClipMac")
     }
     .font(.system(size: Popup.fontSize))
   }

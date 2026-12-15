@@ -1,155 +1,89 @@
-# ClipMac
+<p align="center">
+  <img src="assets/logo.png" width="128" alt="ClipMac logo">
+</p>
 
-**Windows 11'dagi `Win + V` kabi qulay clipboard tarixi — endi Mac uchun.**
+<h1 align="center">ClipMac</h1>
 
-ClipMac nusxalangan hamma narsani (matn, rasm, screenshot, fayl) eslab qoladi. `Cmd + Shift + V` bosilsa, kursor yonida ro'yxat ochiladi: kerakli elementni tanlaysiz, u darhol qo'yiladi.
+<p align="center">Clipboard history for macOS, like <b>Win + V</b> on Windows.</p>
 
-[English version below ↓](#english)
+<p align="center">
+  <img src="assets/screenshots/popup.png" width="450" alt="ClipMac popup">
+</p>
 
----
+Press **`Cmd + Shift + V`**, pick an item, and it is pasted right away. ClipMac remembers text, links, images and screenshots. Everything stays on your Mac.
 
-## Imkoniyatlari
+## Requirements
 
-- ⌨️ **`Cmd + Shift + V`** — clipboard tarixini ochish (Windows'dagi `Win + V` kabi)
-- 📋 Tanlangan element **avtomatik qo'yiladi**, qo'shimcha `Cmd + V` shart emas
-- 🖼 Matn, rasm, screenshot va fayllarni saqlaydi
-- 🔍 Yozish orqali tezkor qidiruv
-- ❌ Har bir element ustiga sichqonchani olib borilsa, uni o'chirish uchun **×** tugmasi chiqadi
-- 🗑 Tepada ixcham ikonkalar: **hammasini tozalash** (adashib bosilmasligi uchun ikki marta bosiladi) va **sozlamalar**
-- 📌 Kerakli elementlarni yuqoriga mahkamlash (pin)
-- 🪶 Yengil, tez, internet talab qilmaydi, ma'lumotlar faqat Mac'ingizda saqlanadi
+- macOS 14 Sonoma or later
+- Apple Silicon or Intel Mac
+- [Homebrew](https://brew.sh)
 
-## Kim ishlata oladi
+## Install
 
-| Talab | |
-|---|---|
-| Operatsion tizim | **macOS 14 Sonoma** yoki undan yangi |
-| Protsessor | Apple Silicon (M1/M2/M3/M4…) va Intel |
-| Homebrew | O'rnatish uchun kerak ([brew.sh](https://brew.sh)) |
-
-## O'rnatish
-
-### 1-qadam. Homebrew o'rnatilganini tekshiring
-
-Terminal'ni oching (`Cmd + Space` → `Terminal`) va yozing:
-
-```bash
-brew --version
-```
-
-Agar `command not found` chiqsa, avval Homebrew'ni o'rnating:
-
-```bash
-/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
-```
-
-### 2-qadam. ClipMac'ni o'rnating
+**1. Install with Homebrew**
 
 ```bash
 brew install --cask sadulla-dev/tap/clipmac
 ```
 
-### 3-qadam. Ilovani ishga tushiring
+**2. Open ClipMac**
 
 ```bash
 open -a ClipMac
 ```
 
-Menyu bar'da (ekran tepasida, o'ng tomonda) ClipMac belgisi paydo bo'ladi.
+A ClipMac icon appears in the menu bar.
 
-### 4-qadam. Accessibility ruxsatini bering
+**3. Allow ClipMac to paste**
 
-Tanlangan element avtomatik qo'yilishi uchun bu ruxsat kerak.
+ClipMac needs permission to paste the item you pick.
 
-1. **System Settings** → **Privacy & Security** → **Accessibility** ni oching
-2. Ro'yxatda **ClipMac** bo'lsa, yoqing. Bo'lmasa, **+** tugmasini bosing → **Applications** → **ClipMac** → **Open**
-3. Mac parolingiz yoki Touch ID bilan tasdiqlang
+1. Open **System Settings → Privacy & Security**.
+2. Open **Device Control and Data Access** (called **Accessibility** on macOS 15 and earlier).
+3. Turn on **ClipMac**. If it is not in the list, click **+**, choose **Applications → ClipMac**, then turn it on.
 
-> Ruxsatsiz ham ishlaydi, faqat tanlangan element clipboard'ga ko'chadi va `Cmd + V` ni o'zingiz bosasiz.
+<p align="center">
+  <img src="assets/screenshots/accessibility.png" width="500" alt="Allow ClipMac in System Settings">
+</p>
 
-### 5-qadam (ixtiyoriy). Kompyuter yoqilganda avtomatik ishga tushsin
+**4. (Optional) Start at login**
 
-`Cmd + Shift + V` → tepadagi ⚙️ ikonka → **General** → **Launch at login** ni yoqing.
+Press `Cmd + Shift + V`, click ⚙️, then turn on **Launch at login**.
 
-## Ishlatish
+## Use
 
-| Amal | Tugma |
+| Action | How |
 |---|---|
-| Tarixni ochish | `Cmd + Shift + V` |
-| Element tanlash | `↑` `↓` yoki sichqoncha |
-| Qo'yish | `Enter` yoki bosish |
-| Qidirish | Shunchaki yozing |
-| Bitta elementni o'chirish | Ustiga borib **×** ni bosing yoki `Option + Delete` |
-| Hammasini tozalash | Tepadagi 🗑 ikonka (ikki marta bosiladi) |
-| Pin qilish | `Option + P` |
-| Yopish | `Esc` |
+| Open history | `Cmd + Shift + V` |
+| Paste an item | Click it, or select with `↑` `↓` and press `Enter` |
+| Search | Just start typing |
+| Delete one item | Hover and click **×** |
+| Clear history | Click 🗑, then **Confirm** (pinned items stay) |
+| Pin an item | `Option + P` |
+| Settings / Quit | ⚙️ / ⏻ in the top bar |
+| Close | `Esc` |
 
-💡 **Maslahat:** screenshot'lar to'g'ridan-to'g'ri clipboard'ga tushishi uchun `Cmd + Ctrl + Shift + 4` dan foydalaning yoki bir marta shu buyruqni bering:
+<p align="center">
+  <img src="assets/screenshots/delete.png" width="450" alt="Delete one item">
+  <br><br>
+  <img src="assets/screenshots/clear-all.png" width="450" alt="Clear history">
+</p>
 
-```bash
-defaults write com.apple.screencapture target clipboard && killall SystemUIServer
-```
+**Tip:** to send screenshots straight to the clipboard, use `Cmd + Ctrl + Shift + 4`.
 
-## Yangilash va o'chirish
-
-```bash
-brew upgrade --cask clipmac      # yangilash
-brew uninstall --cask clipmac    # o'chirish
-```
-
-## Muammolar
-
-**"ClipMac is damaged" yoki "can't be opened" xabari chiqsa:**
-ClipMac Apple tomonidan notarizatsiya qilinmagan (bu pullik Apple Developer akkaunti talab qiladi). Brew orqali o'rnatilganda bu avtomatik hal qilinadi. Agar qo'lda yuklab olgan bo'lsangiz:
+## Update or remove
 
 ```bash
-xattr -dr com.apple.quarantine /Applications/ClipMac.app
+brew upgrade --cask clipmac
+brew uninstall --cask clipmac
 ```
 
-**`Cmd + Shift + V` ishlamayapti:** boshqa dastur shu tugmani band qilgan bo'lishi mumkin. ⚙️ Sozlamalar → **General** → **Open** dan boshqa tugmani tanlang.
+## Troubleshooting
 
-## Manba koddan build qilish
+**Items are copied but not pasted.** In **Device Control and Data Access** (or **Accessibility**), select ClipMac, click **−** to remove it, then add it again with **+**.
 
-Xcode 16+ kerak.
+**`Cmd + Shift + V` does nothing.** Another app may use the same shortcut. Click ⚙️ → **General** and pick a different shortcut.
 
-```bash
-git clone https://github.com/Sadulla-Dev/ClipMac.git
-cd ClipMac
-xcodebuild -project ClipMac.xcodeproj -scheme ClipMac -configuration Release \
-  -derivedDataPath build CODE_SIGN_IDENTITY="-" CODE_SIGN_STYLE=Manual \
-  DEVELOPMENT_TEAM="" ENABLE_HARDENED_RUNTIME=NO build
-open build/Build/Products/Release/ClipMac.app
-```
+## License
 
-## Litsenziya
-
-MIT. Batafsil: [LICENSE](LICENSE).
-
----
-
-<a name="english"></a>
-
-## English
-
-**ClipMac** is a lightweight clipboard history manager for macOS that works like `Win + V` on Windows 11.
-
-- Press **`Cmd + Shift + V`** to open your clipboard history next to the cursor
-- Selected items are **pasted automatically**
-- Stores text, images, screenshots and files; type to search
-- Hover an item and click **×** to delete it; compact top bar with **Clear all** (double-click to confirm) and **Settings**
-- All data stays on your Mac
-
-**Requirements:** macOS 14 Sonoma or later, Apple Silicon or Intel.
-
-**Install:**
-
-```bash
-brew install --cask sadulla-dev/tap/clipmac
-open -a ClipMac
-```
-
-Then grant **Accessibility** permission (System Settings → Privacy & Security → Accessibility → enable ClipMac) so items can be pasted automatically.
-
-**Update / remove:** `brew upgrade --cask clipmac` / `brew uninstall --cask clipmac`
-
-Licensed under MIT. See [LICENSE](LICENSE).
+MIT. See [LICENSE](LICENSE).

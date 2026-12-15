@@ -130,7 +130,7 @@ struct ListItemView<Title: View, ID: Hashable>: View {
             .contentShape(Rectangle())
         }
         .buttonStyle(.plain)
-        .help("O'chirish")
+        .help("Delete")
         .opacity(isHovered || isSelected ? 1 : 0)
         .allowsHitTesting(isHovered || isSelected)
         .padding(.trailing, 6)
