@@ -115,7 +115,7 @@ Xcode 16+ kerak.
 ```bash
 git clone https://github.com/Sadulla-Dev/ClipMac.git
 cd ClipMac
-xcodebuild -project Maccy.xcodeproj -scheme Maccy -configuration Release \
+xcodebuild -project ClipMac.xcodeproj -scheme ClipMac -configuration Release \
   -derivedDataPath build CODE_SIGN_IDENTITY="-" CODE_SIGN_STYLE=Manual \
   DEVELOPMENT_TEAM="" ENABLE_HARDENED_RUNTIME=NO build
 open build/Build/Products/Release/ClipMac.app
@@ -123,7 +123,7 @@ open build/Build/Products/Release/ClipMac.app
 
 ## Litsenziya
 
-MIT. ClipMac ochiq kodli [Maccy](https://github.com/p0deje/Maccy) loyihasi (muallif: Alex Rodionov) asosida yaratilgan. Batafsil: [LICENSE](LICENSE).
+MIT. Batafsil: [LICENSE](LICENSE).
 
 ---
 
@@ -152,4 +152,4 @@ Then grant **Accessibility** permission (System Settings → Privacy & Security 
 
 **Update / remove:** `brew upgrade --cask clipmac` / `brew uninstall --cask clipmac`
 
-ClipMac is based on the open-source [Maccy](https://github.com/p0deje/Maccy) by Alex Rodionov. Licensed under MIT.
+Licensed under MIT. See [LICENSE](LICENSE).
