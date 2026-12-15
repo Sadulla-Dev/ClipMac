@@ -86,5 +86,6 @@ struct HeaderIconsView: View {
       }
       .help("ClipMac'dan chiqish")
     }
+    .font(.system(size: Popup.fontSize))
   }
 }

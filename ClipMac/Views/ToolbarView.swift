@@ -42,7 +42,7 @@ struct ToolbarButton<Label: View>: View {
       label()
     }
     .buttonStyle(.plain)
-    .frame(height: 23)
+    .frame(height: 30)
     .excludeFromWindowMovableByBackground()
   }
 

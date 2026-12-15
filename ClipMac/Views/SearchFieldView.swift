@@ -11,16 +11,17 @@ struct SearchFieldView: View {
       RoundedRectangle(cornerRadius: Popup.cornerRadius, style: .continuous)
         .fill(Color.secondary)
         .opacity(0.1)
-        .frame(height: 23)
+        .frame(height: 30)
 
       HStack {
         Image(systemName: "magnifyingglass")
-          .frame(width: 11, height: 11)
+          .frame(width: 14, height: 14)
           .padding(.leading, 5)
           .opacity(0.8)
           .accessibilityHidden(true)
 
         TextField(placeholder, text: $query)
+          .font(.system(size: Popup.fontSize))
           .disableAutocorrection(true)
           .lineLimit(1)
           .textFieldStyle(.plain)

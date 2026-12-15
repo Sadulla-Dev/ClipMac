@@ -31,11 +31,9 @@ class Popup {
     4
   }
 
-  static let itemHeight: CGFloat = if #available(macOS 26.0, *) {
-    24
-  } else {
-    22
-  }
+  static let itemHeight: CGFloat = 30
+  static let fontSize: CGFloat = 14
+  static let maxVisibleItems: CGFloat = 7
 
   var needsResize = false
   var height: CGFloat = 0
@@ -47,6 +45,11 @@ class Popup {
   var minimumHeight: CGFloat {
     // Reserve space for 3 items
     return suitableHeight(for: 3 * Popup.itemHeight)
+  }
+
+  // Show at most `maxVisibleItems` rows; the rest scrolls.
+  var maximumHeight: CGFloat {
+    return suitableHeight(for: Self.maxVisibleItems * (Self.itemHeight + 1) + Self.verticalPadding * 2)
   }
 
   private var eventsMonitor: Any?
@@ -106,6 +109,8 @@ class Popup {
 
     height = max(height, minHeight)
     height = min(height, Defaults[.windowSize].height)
+    // Show at most `maxVisibleItems` rows; the rest scrolls.
+    height = min(height, maximumHeight)
     return height
   }
 

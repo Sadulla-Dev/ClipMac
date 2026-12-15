@@ -140,6 +140,11 @@ class AppDelegate: NSObject, NSApplicationDelegate {
 
   @MainActor
   private func migrateUserDefaults() {
+    ensureMigration(key: "2026-12-15-clipmac-popup-size-v2") {
+      // Larger text and a wider popup by default.
+      Defaults.reset(.windowSize, .imageMaxHeight)
+    }
+
     ensureMigration(key: "2026-12-15-clipmac-hide-footer") {
       // ClipMac uses the top icon bar instead of the footer.
       Defaults[.showFooter] = false

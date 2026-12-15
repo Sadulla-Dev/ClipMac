@@ -15,6 +15,7 @@ struct ListHeaderView: View {
     HStack {
       if showTitle {
         Text(verbatim: "ClipMac")
+          .font(.system(size: Popup.fontSize, weight: .semibold))
           .foregroundStyle(.secondary)
           .padding(.leading, 5)
       }

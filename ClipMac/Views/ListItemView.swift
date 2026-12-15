@@ -137,7 +137,17 @@ struct ListItemView<Title: View, ID: Hashable>: View {
         .excludeFromWindowMovableByBackground()
       }
     }
+    .font(.system(size: Popup.fontSize))
     .frame(minHeight: Popup.itemHeight)
+    .overlay(alignment: .bottom) {
+      Rectangle()
+        .fill(Color.primary.opacity(0.08))
+        .frame(height: 1)
+        .padding(.horizontal, 8)
+        .opacity(isSelected ? 0 : 1)
+        .offset(y: 1)
+    }
+    .padding(.bottom, 1)
     .id(id)
     .frame(maxWidth: .infinity, alignment: .leading)
     .foregroundStyle(isSelected ? Color.white : .primary)
