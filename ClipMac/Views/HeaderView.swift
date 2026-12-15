@@ -77,6 +77,14 @@ struct HeaderIconsView: View {
           .foregroundStyle(Color.secondary)
       }
       .help("Sozlamalar")
+
+      ToolbarButton {
+        appState.quit()
+      } label: {
+        Image(systemName: "power")
+          .foregroundStyle(Color.secondary)
+      }
+      .help("ClipMac'dan chiqish")
     }
   }
 }
