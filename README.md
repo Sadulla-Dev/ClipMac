@@ -73,9 +73,11 @@ Press `Cmd + Shift + V`, click ⚙️, then turn on **Launch at login**.
 
 ## Update or remove
 
+ClipMac checks for updates on its own. To check now: ⚙️ → **General** → **Check Now**.
+
 ```bash
-brew upgrade --cask clipmac
-brew uninstall --cask clipmac
+brew upgrade --cask clipmac     # update with Homebrew
+brew uninstall --cask clipmac   # remove
 ```
 
 ## Troubleshooting
