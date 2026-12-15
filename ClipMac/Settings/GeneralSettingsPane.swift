@@ -23,6 +23,12 @@ struct GeneralSettingsPane: View {
         LaunchAtLogin.Toggle {
           Text("LaunchAtLogin", tableName: "GeneralSettings")
         }
+        Defaults.Toggle(key: .captureScreenshotFiles) {
+          Text(verbatim: "Add screenshots to history")
+        }
+        .onChange { _ in
+          ScreenshotWatcher.shared.start()
+        }
         Toggle(isOn: $updater.automaticallyChecksForUpdates) {
           Text("CheckForUpdates", tableName: "GeneralSettings")
         }

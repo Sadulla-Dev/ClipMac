@@ -69,7 +69,7 @@ Press `Cmd + Shift + V`, click ⚙️, then turn on **Launch at login**.
   <img src="assets/screenshots/clear-all.png" width="450" alt="Clear history">
 </p>
 
-**Tip:** to send screenshots straight to the clipboard, use `Cmd + Ctrl + Shift + 4`.
+**Screenshots:** every screenshot you take (`Cmd + Shift + 3`, `4` or `5`) is added to ClipMac automatically, even when macOS saves it as a file. The first time, macOS may ask to let ClipMac access your Desktop: click **Allow**. You can turn this off in ⚙️ → **General** → **Add screenshots to history**.
 
 ## Update or remove
 
