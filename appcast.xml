@@ -2,5 +2,14 @@
 <rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
   <channel>
     <title>ClipMac</title>
+    <item>
+      <title>Version 1.0.7</title>
+      <pubDate>Tue, 15 Dec 2026 12:45:43 +0000</pubDate>
+      <sparkle:version>10007</sparkle:version>
+      <sparkle:shortVersionString>1.0.7</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Update ClipMac from Settings &gt; General &gt; Check Now</li><li>Automatic update checks</li></ul>]]></description>
+      <enclosure url="https://github.com/Sadulla-Dev/ClipMac/releases/download/v1.0.7/ClipMac.zip" length="7619267" type="application/octet-stream" sparkle:edSignature="b+7yYiD7dI/Fg79XCQ2r3IRfHiUmI3PtoZgNp1dnpFeaWv7+b/AtCt5/Jcrbxy3GpE3wXoWPX+GY1TUyYxIiDg=="/>
+    </item>
   </channel>
 </rss>

@@ -29,13 +29,15 @@
 	<key>NSPrincipalClass</key>
 	<string>NSApplication</string>
 	<key>SUEnableAutomaticChecks</key>
-	<false/>
+	<true/>
 	<key>SUEnableDownloaderService</key>
 	<true/>
 	<key>SUEnableInstallerLauncherService</key>
 	<true/>
 	<key>SUFeedURL</key>
 	<string>https://raw.githubusercontent.com/Sadulla-Dev/ClipMac/main/appcast.xml</string>
+	<key>SUPublicEDKey</key>
+	<string>1HgWEWVfwvuUicZw6ekJaLy0qMXnwmiwhkgrhbK4R5g=</string>
 	<key>UTExportedTypeDeclarations</key>
 	<array>
 		<dict>
