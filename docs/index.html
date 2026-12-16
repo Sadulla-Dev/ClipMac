@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ClipMac – Free Clipboard Manager for Mac (Win+V for macOS)</title>
+  <meta name="description" content="ClipMac is a free, open-source clipboard manager for Mac. Get clipboard history like Windows Win+V: press Cmd+Shift+V, pick text, an image or a screenshot, and it pastes.">
+  <meta name="keywords" content="clipboard manager mac, clipboard history mac, win+v mac, mac clipboard, macos clipboard history, copy paste history mac, free clipboard app mac">
+  <link rel="canonical" href="https://sadulla-dev.github.io/ClipMac/">
+  <link rel="icon" type="image/png" href="img/favicon.png">
+  <link rel="apple-touch-icon" href="img/logo-180.png">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ClipMac">
+  <meta property="og:title" content="ClipMac – Clipboard history for Mac, like Win+V">
+  <meta property="og:description" content="Free, open-source clipboard manager for macOS. Press Cmd+Shift+V, pick an item, it pastes.">
+  <meta property="og:url" content="https://sadulla-dev.github.io/ClipMac/">
+  <meta property="og:image" content="https://sadulla-dev.github.io/ClipMac/img/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="ClipMac – Clipboard history for Mac, like Win+V">
+  <meta name="twitter:description" content="Free, open-source clipboard manager for macOS. Press Cmd+Shift+V, pick an item, it pastes.">
+  <meta name="twitter:image" content="https://sadulla-dev.github.io/ClipMac/img/og.png">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "ClipMac",
+    "description": "Free, open-source clipboard manager for Mac with clipboard history like Windows Win+V.",
+    "applicationCategory": "UtilitiesApplication",
+    "operatingSystem": "macOS 14 or later",
+    "url": "https://sadulla-dev.github.io/ClipMac/",
+    "downloadUrl": "https://github.com/Sadulla-Dev/ClipMac/releases/latest",
+    "image": "https://sadulla-dev.github.io/ClipMac/img/og.png",
+    "screenshot": "https://sadulla-dev.github.io/ClipMac/img/popup.png",
+    "license": "https://opensource.org/licenses/MIT",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+    "author": { "@type": "Person", "name": "Sadulla", "url": "https://github.com/Sadulla-Dev" }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Does Mac have clipboard history like Windows Win+V?",
+        "acceptedAnswer": { "@type": "Answer", "text": "macOS keeps only the last copied item. ClipMac adds a full clipboard history: press Cmd+Shift+V to see everything you copied and paste any item." }
+      },
+      {
+        "@type": "Question",
+        "name": "Is ClipMac free?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Yes. ClipMac is free and open source under the MIT license." }
+      },
+      {
+        "@type": "Question",
+        "name": "How do I install ClipMac?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Run: brew install --cask sadulla-dev/tap/clipmac, then open ClipMac and allow it in System Settings, Privacy & Security." }
+      },
+      {
+        "@type": "Question",
+        "name": "Does ClipMac save screenshots?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Yes. Screenshots taken with Cmd+Shift+3, 4 or 5 are added to the clipboard history automatically." }
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    :root { --fg: #1d1d1f; --muted: #6e6e73; --bg: #ffffff; --soft: #f5f5f7; --accent: #2b4bef; --code: #f0f2f7; }
+    @media (prefers-color-scheme: dark) {
+      :root { --fg: #f5f5f7; --muted: #a1a1a6; --bg: #111113; --soft: #1c1c1f; --accent: #6e8bff; --code: #23232a; }
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; color: var(--fg); background: var(--bg); }
+    main { max-width: 880px; margin: 0 auto; padding: 0 24px; }
+    header { text-align: center; padding: 72px 0 40px; }
+    header img.logo { width: 112px; height: 112px; }
+    h1 { font-size: 48px; line-height: 1.1; margin: 16px 0 8px; letter-spacing: -0.02em; }
+    .tagline { font-size: 22px; color: var(--muted); margin: 0 0 28px; }
+    .buttons { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+    .btn { display: inline-block; padding: 12px 22px; border-radius: 12px; font-weight: 600; text-decoration: none; }
+    .btn.primary { background: var(--accent); color: #fff; }
+    .btn.secondary { background: var(--soft); color: var(--fg); }
+    .hero { display: block; margin: 40px auto 0; max-width: 100%; width: 450px; border-radius: 12px; box-shadow: 0 20px 50px rgba(0,0,0,.25); }
+    section { padding: 40px 0; border-top: 1px solid var(--soft); }
+    h2 { font-size: 28px; margin: 0 0 16px; letter-spacing: -0.01em; }
+    .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; padding: 0; list-style: none; }
+    .features li { background: var(--soft); border-radius: 14px; padding: 18px 20px; }
+    .features b { display: block; margin-bottom: 4px; }
+    pre { background: var(--code); border-radius: 12px; padding: 16px 18px; overflow-x: auto; font-size: 15px; }
+    code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+    kbd { font-family: inherit; background: var(--soft); border: 1px solid rgba(127,127,127,.3); border-bottom-width: 2px; border-radius: 6px; padding: 1px 7px; font-size: 15px; }
+    ol li { margin-bottom: 10px; }
+    .shot { display: block; max-width: 100%; margin: 16px auto; border-radius: 10px; }
+    details { background: var(--soft); border-radius: 12px; padding: 14px 18px; margin-bottom: 10px; }
+    summary { font-weight: 600; cursor: pointer; }
+    footer { text-align: center; color: var(--muted); font-size: 15px; padding: 40px 0 60px; }
+    a { color: var(--accent); }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <img class="logo" src="img/logo.png" alt="ClipMac app icon">
+    <h1>ClipMac</h1>
+    <p class="tagline">Free clipboard manager for Mac.<br>Clipboard history like <b>Win + V</b> on Windows.</p>
+    <div class="buttons">
+      <a class="btn primary" href="#install">Install</a>
+      <a class="btn secondary" href="https://github.com/Sadulla-Dev/ClipMac">View on GitHub</a>
+    </div>
+    <img class="hero" src="img/popup.png" width="450" height="262" alt="ClipMac clipboard history popup on macOS">
+  </header>
+
+  <section>
+    <h2>Clipboard history on your Mac</h2>
+    <p>macOS remembers only the last thing you copied. ClipMac remembers all of it. Press <kbd>Cmd</kbd> <kbd>Shift</kbd> <kbd>V</kbd>, pick an item and it is pasted right where you are typing, just like <kbd>Win</kbd> <kbd>V</kbd> on Windows.</p>
+    <ul class="features">
+      <li><b>Win + V for Mac</b>Open your clipboard history next to the cursor with one shortcut.</li>
+      <li><b>Pastes for you</b>Click an item or press Enter. No extra Cmd + V.</li>
+      <li><b>Text, links, images</b>Screenshots are added to the history automatically.</li>
+      <li><b>Fast search</b>Just start typing to find anything you copied.</li>
+      <li><b>Private</b>Everything stays on your Mac. No account, no cloud.</li>
+      <li><b>Free and open source</b>MIT licensed. Apple Silicon and Intel.</li>
+    </ul>
+  </section>
+
+  <section id="install">
+    <h2>Install</h2>
+    <p>Requires macOS 14 Sonoma or later and <a href="https://brew.sh">Homebrew</a>.</p>
+    <ol>
+      <li>Install ClipMac:
+        <pre><code>brew install --cask sadulla-dev/tap/clipmac</code></pre>
+      </li>
+      <li>Open it:
+        <pre><code>open -a ClipMac</code></pre>
+      </li>
+      <li>Allow ClipMac to paste: <b>System Settings → Privacy &amp; Security → Device Control and Data Access</b> (called <b>Accessibility</b> on macOS 15 and earlier), then turn on <b>ClipMac</b>.
+        <img class="shot" src="img/accessibility.png" width="500" alt="Allow ClipMac in macOS System Settings" loading="lazy">
+      </li>
+      <li>Press <kbd>Cmd</kbd> <kbd>Shift</kbd> <kbd>V</kbd>. That is it.</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>How to use</h2>
+    <p>Select with <kbd>↑</kbd> <kbd>↓</kbd> and press <kbd>Enter</kbd>, or just click. Type to search. Hover an item and click <b>×</b> to delete it. Use the icons at the top to clear history, open settings or quit.</p>
+    <img class="shot" src="img/delete.png" width="450" alt="Delete an item from ClipMac clipboard history" loading="lazy">
+    <p>ClipMac updates itself. To check now, open settings and click <b>Check Now</b>.</p>
+  </section>
+
+  <section>
+    <h2>FAQ</h2>
+    <details>
+      <summary>Does Mac have clipboard history like Windows Win+V?</summary>
+      <p>Not built in. macOS keeps only the last copied item. ClipMac adds a full clipboard history that opens with Cmd + Shift + V.</p>
+    </details>
+    <details>
+      <summary>Is ClipMac free?</summary>
+      <p>Yes. It is free and open source under the MIT license.</p>
+    </details>
+    <details>
+      <summary>Items are copied but not pasted. What do I do?</summary>
+      <p>Open System Settings → Privacy &amp; Security → Device Control and Data Access (or Accessibility), remove ClipMac with −, then add it again with +.</p>
+    </details>
+    <details>
+      <summary>How do I uninstall ClipMac?</summary>
+      <p>Run <code>brew uninstall --cask clipmac</code>.</p>
+    </details>
+  </section>
+
+  <footer>
+    ClipMac is open source on <a href="https://github.com/Sadulla-Dev/ClipMac">GitHub</a> · MIT License
+  </footer>
+</main>
+</body>
+</html>

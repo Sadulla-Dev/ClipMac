@@ -4,7 +4,7 @@
 
 <h1 align="center">ClipMac</h1>
 
-<p align="center">Clipboard history for macOS, like <b>Win + V</b> on Windows.</p>
+<p align="center">Free clipboard manager for Mac. Clipboard history like <b>Win + V</b> on Windows.<br><a href="https://sadulla-dev.github.io/ClipMac/">sadulla-dev.github.io/ClipMac</a></p>
 
 <p align="center">
   <img src="assets/screenshots/popup.png" width="450" alt="ClipMac popup">
