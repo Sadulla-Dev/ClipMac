@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ClipMac – история буфера обмена на Mac, аналог Win+V (бесплатно)</title>
+  <meta name="description" content="Как посмотреть буфер обмена на Mac? ClipMac — бесплатный менеджер буфера обмена для macOS, аналог Win+V: нажмите Cmd+Shift+V и выберите текст, картинку или скриншот из истории.">
+  <link rel="canonical" href="https://sadulla-dev.github.io/ClipMac/ru/">
+  <link rel="alternate" hreflang="en" href="https://sadulla-dev.github.io/ClipMac/">
+  <link rel="alternate" hreflang="ru" href="https://sadulla-dev.github.io/ClipMac/ru/">
+  <link rel="alternate" hreflang="x-default" href="https://sadulla-dev.github.io/ClipMac/">
+  <link rel="icon" type="image/png" href="../img/favicon.png">
+  <link rel="apple-touch-icon" href="../img/logo-180.png">
+  <link rel="stylesheet" href="../style.css">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ClipMac">
+  <meta property="og:title" content="ClipMac – история буфера обмена на Mac, как Win+V">
+  <meta property="og:description" content="Бесплатный менеджер буфера обмена для macOS. Cmd+Shift+V — выберите элемент, и он вставится.">
+  <meta property="og:url" content="https://sadulla-dev.github.io/ClipMac/ru/">
+  <meta property="og:image" content="https://sadulla-dev.github.io/ClipMac/img/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://sadulla-dev.github.io/ClipMac/img/og.png">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "ClipMac",
+    "inLanguage": "ru",
+    "description": "Бесплатный менеджер буфера обмена для Mac с историей буфера обмена, как Win+V в Windows.",
+    "applicationCategory": "UtilitiesApplication",
+    "operatingSystem": "macOS 14 и новее",
+    "url": "https://sadulla-dev.github.io/ClipMac/ru/",
+    "downloadUrl": "https://github.com/Sadulla-Dev/ClipMac/releases/latest",
+    "image": "https://sadulla-dev.github.io/ClipMac/img/og.png",
+    "license": "https://opensource.org/licenses/MIT",
+    "isAccessibleForFree": true,
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+    "author": { "@type": "Person", "name": "Sadulla", "url": "https://github.com/Sadulla-Dev" }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "inLanguage": "ru",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Как посмотреть буфер обмена на Mac?",
+        "acceptedAnswer": { "@type": "Answer", "text": "macOS хранит только последний скопированный элемент. Чтобы посмотреть всю историю буфера обмена на Mac, установите ClipMac и нажмите Cmd+Shift+V." }
+      },
+      {
+        "@type": "Question",
+        "name": "Где буфер обмена на макбуке?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Буфер обмена в macOS не виден. В Finder можно выбрать Правка → Показать буфер обмена, но там только текущий элемент. Для истории копирования используйте ClipMac." }
+      },
+      {
+        "@type": "Question",
+        "name": "Есть ли аналог Win+V на Mac?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Встроенного нет. ClipMac работает так же: Cmd+Shift+V открывает историю буфера обмена, выбранный элемент сразу вставляется." }
+      },
+      {
+        "@type": "Question",
+        "name": "Как сделать скриншот в буфер обмена на Mac?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Нажмите Cmd+Ctrl+Shift+4. С ClipMac все скриншоты (Cmd+Shift+3, 4 или 5) автоматически попадают в историю буфера обмена." }
+      },
+      {
+        "@type": "Question",
+        "name": "Как очистить буфер обмена на макбуке?",
+        "acceptedAnswer": { "@type": "Answer", "text": "В ClipMac нажмите Cmd+Shift+V, затем значок корзины и Confirm. Закреплённые элементы останутся. Один элемент удаляется кнопкой ×." }
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+<main>
+  <nav class="lang"><a href="../" hreflang="en" lang="en">English</a> · <b>Русский</b></nav>
+  <header>
+    <img class="logo" src="../img/logo.png" width="112" height="112" alt="ClipMac — менеджер буфера обмена для Mac">
+    <h1>ClipMac</h1>
+    <p class="tagline">Бесплатный менеджер буфера обмена для Mac.<br>История буфера обмена, как <b>Win + V</b> в Windows.</p>
+    <div class="buttons">
+      <a class="btn primary" href="#install">Установить</a>
+      <a class="btn secondary" href="https://github.com/Sadulla-Dev/ClipMac">GitHub</a>
+    </div>
+    <img class="hero" src="../img/popup.png" width="450" height="262" alt="История буфера обмена на Mac в ClipMac">
+  </header>
+
+  <section>
+    <h2>История буфера обмена на Mac</h2>
+    <p>Mac помнит только последнее, что вы скопировали. ClipMac хранит всю историю копирования. Нажмите <kbd>Cmd</kbd> <kbd>Shift</kbd> <kbd>V</kbd>, выберите элемент, и он вставится туда, где вы печатаете. Точно как <kbd>Win</kbd> <kbd>V</kbd> в Windows.</p>
+    <ul class="features">
+      <li><b>Аналог Win + V</b>История буфера обмена открывается рядом с курсором.</li>
+      <li><b>Сам вставляет</b>Кликните или нажмите Enter, без лишнего Cmd + V.</li>
+      <li><b>Текст, ссылки, картинки, скриншоты</b>Скриншоты попадают в историю автоматически.</li>
+      <li><b>Поиск</b>Просто начните печатать.</li>
+      <li><b>Приватно</b>Всё хранится только на вашем Mac.</li>
+      <li><b>Бесплатно, open source</b>MacBook Air, MacBook Pro, iMac, Mac mini. Apple Silicon и Intel.</li>
+    </ul>
+  </section>
+
+  <section id="install">
+    <h2>Установка</h2>
+    <p>macOS 14 Sonoma, 15 Sequoia, 26 Tahoe и 27. Нужен <a href="https://brew.sh">Homebrew</a>.</p>
+    <ol>
+      <li>Установите:
+        <pre><code>brew install --cask sadulla-dev/tap/clipmac</code></pre>
+      </li>
+      <li>Откройте:
+        <pre><code>open -a ClipMac</code></pre>
+      </li>
+      <li>Разрешите вставку: <b>Системные настройки → Конфиденциальность и безопасность → Device Control and Data Access</b> (в macOS 15 и раньше — <b>Универсальный доступ</b>), включите <b>ClipMac</b>.
+        <img class="shot" src="../img/accessibility.png" width="500" height="550" alt="Разрешение для ClipMac в настройках macOS" loading="lazy">
+      </li>
+      <li>Нажмите <kbd>Cmd</kbd> <kbd>Shift</kbd> <kbd>V</kbd>. Готово.</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>Как посмотреть буфер обмена на Mac</h2>
+    <div class="howto">
+      <ol>
+        <li>Копируйте как обычно (<kbd>Cmd</kbd> <kbd>C</kbd>) или делайте скриншоты.</li>
+        <li>Нажмите <kbd>Cmd</kbd> <kbd>Shift</kbd> <kbd>V</kbd> — откроется история буфера обмена.</li>
+        <li>Кликните на элемент или выберите <kbd>↑</kbd> <kbd>↓</kbd> и <kbd>Enter</kbd>.</li>
+        <li>Удалить один элемент — наведите и нажмите <b>×</b>. Очистить всё — корзина и <b>Confirm</b>.</li>
+      </ol>
+    </div>
+    <img class="shot" src="../img/delete.png" width="450" height="140" alt="Удаление элемента из истории буфера обмена" loading="lazy">
+  </section>
+
+  <section>
+    <h2>Вопросы</h2>
+    <details>
+      <summary>Где буфер обмена на макбуке?</summary>
+      <p>Буфер обмена в macOS не виден. В Finder есть <b>Правка → Показать буфер обмена</b>, но там только текущий элемент. Для истории используйте ClipMac.</p>
+    </details>
+    <details>
+      <summary>Как сделать скриншот в буфер обмена на Mac?</summary>
+      <p>Нажмите <kbd>Cmd</kbd> <kbd>Ctrl</kbd> <kbd>Shift</kbd> <kbd>4</kbd>. С ClipMac скриншоты, сохранённые на рабочий стол, тоже попадают в историю.</p>
+    </details>
+    <details>
+      <summary>Копируется, но не вставляется. Что делать?</summary>
+      <p>Откройте настройки → Конфиденциальность и безопасность → Device Control and Data Access (или Универсальный доступ), удалите ClipMac кнопкой −, затем добавьте снова через +.</p>
+    </details>
+    <details>
+      <summary>Как обновить или удалить ClipMac?</summary>
+      <p>ClipMac обновляется сам; проверить вручную — <b>Check Now</b> в настройках. Удалить: <code>brew uninstall --cask clipmac</code>.</p>
+    </details>
+  </section>
+
+  <footer>
+    ClipMac — open source на <a href="https://github.com/Sadulla-Dev/ClipMac">GitHub</a> · MIT License
+  </footer>
+</main>
+</body>
+</html>
